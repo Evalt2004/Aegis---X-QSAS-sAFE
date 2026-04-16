@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/QSAS-Aegis-X-Webpage/',
+  base: '/Aegis---X-QSAS-sAFE/',
   plugins: [react()],
 
   server: {
